@@ -1,0 +1,72 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  
+}
+
+body,
+html {
+  background-color: #29262c;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Dosis', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+#calculator {
+  min-width: 400px;
+  width: 100%;
+  background-color: #967c6d;
+}
+.display {
+  height: 20%;
+  background-color: #382325;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 5px 10px 10px 10px;
+  margin: 10px 10px 0 10px;
+  color: #ffffff;
+  font-size: 1.5em;
+}
+.all-rows {
+  padding: 0 10px 5px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+.button-wrapper {
+  flex-basis: 25%;        
+  box-sizing: border-box; 
+  padding: 8px;           
+}
+.plus {
+  flex-basis: 50%;        
+}
+.operators{
+  color: #fff;
+}
+.button-wrapper .button {
+  background-color: #fff;
+  color: #923532;
+  font-size: 1.25em;
+  border: none;
+  cursor: pointer;
+  height: 50px;
+  width:100%;
+  border-radius:5px;
+  box-shadow: 0 4px rgba(0, 0, 0, 0.06);
+}
+.button-wrapper .operators{
+  color: #fff;
+  background-color: #923532;
+}
